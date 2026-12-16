@@ -4,7 +4,7 @@
 
 ### Full-Stack Web Developer · PHP & Laravel
 
-Working on ERP and business management systems with Laravel, Vue and MySQL.
+Building ERP and business management systems with Laravel, Vue and MySQL.
 
 [![School Management System](https://img.shields.io/badge/Featured-School_Management_System-7C3AED?style=flat-square&labelColor=0D1117)](https://github.com/SHUVO591008/school)
 [![Repositories](https://img.shields.io/badge/Browse-Repositories-2563EB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white)](https://github.com/SHUVO591008?tab=repositories)
@@ -15,7 +15,7 @@ Working on ERP and business management systems with Laravel, Vue and MySQL.
 
 ## About Me
 
-I work on business software with PHP and Laravel: education ERP, distribution management, school and coaching systems. I work on both sides of the application, from relational database design, accounting logic and REST APIs to Vue and Blade interfaces.
+I build business software with PHP and Laravel: education ERP, distribution management, school and coaching systems. I work on both sides of the application, from relational database design, accounting logic and REST APIs to Vue and Blade interfaces.
 
 My larger and more recent work is in private repositories. The public ones show earlier work and smaller examples.
 
@@ -46,7 +46,7 @@ My larger and more recent work is in private repositories. The public ones show 
 ![Composer](https://img.shields.io/badge/Composer-0D1117?style=flat-square&logo=composer&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
 
-## What I Work On
+## What I Build
 
 | Area | Where to see it |
 | --- | --- |
@@ -62,7 +62,7 @@ My larger and more recent work is in private repositories. The public ones show 
 
 ## Private Work
 
-These repositories are private, so product names and source code are not shown.
+I developed these systems in private repositories, so product names and source code are not shown.
 
 | Type of system | Scope | Built with |
 | --- | --- | --- |
