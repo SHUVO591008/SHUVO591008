@@ -4,7 +4,7 @@
 
 ### Full-Stack Web Developer · PHP & Laravel
 
-Building database-driven web applications with Laravel, MySQL, jQuery and Bootstrap.
+Working on ERP and business management systems with Laravel, Vue and MySQL.
 
 [![School Management System](https://img.shields.io/badge/Featured-School_Management_System-7C3AED?style=flat-square&labelColor=0D1117)](https://github.com/SHUVO591008/school)
 [![Repositories](https://img.shields.io/badge/Browse-Repositories-2563EB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white)](https://github.com/SHUVO591008?tab=repositories)
@@ -15,7 +15,9 @@ Building database-driven web applications with Laravel, MySQL, jQuery and Bootst
 
 ## About Me
 
-I am a web developer focused on PHP and Laravel. My main project is a school management system covering student registration, fees, marks, attendance, payroll and PDF reports. I work on both sides of the application: relational database design and server-side logic, and Bootstrap/jQuery interfaces that talk to it over AJAX.
+I work on business software with PHP and Laravel: education ERP, distribution management, school and coaching systems. I work on both sides of the application, from relational database design, accounting logic and REST APIs to Vue and Blade interfaces.
+
+My larger and more recent work is in private repositories. The public ones show earlier work and smaller examples.
 
 <!-- OPTIONAL: add your real name, location and availability here once you want them public. -->
 
@@ -29,6 +31,10 @@ I am a web developer focused on PHP and Laravel. My main project is a school man
 
 **Frontend**
 
+![Vue 3](https://img.shields.io/badge/Vue_3-0D1117?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6)
+![Inertia](https://img.shields.io/badge/Inertia-0D1117?style=flat-square&logo=inertia&logoColor=9553E9)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![jQuery](https://img.shields.io/badge/jQuery-0D1117?style=flat-square&logo=jquery&logoColor=0769AD)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-0D1117?style=flat-square&logo=bootstrap&logoColor=7952B3)
@@ -44,11 +50,24 @@ I am a web developer focused on PHP and Laravel. My main project is a school man
 
 | Area | Where to see it |
 | --- | --- |
+| ERP development | Private: multi-tenant education ERP with Laravel, Vue 3 and TypeScript |
+| Business management software | Private: distribution, stock, accounting and payroll system with Laravel |
+| REST APIs | Private: token-authenticated API with Laravel Sanctum |
+| Coaching centre management | Private: admissions, exams, fees and payroll with Laravel |
 | School management software | [school](https://github.com/SHUVO591008/school): registration, fees, marks, attendance, payroll, ID cards |
 | Relational database design | [school](https://github.com/SHUVO591008/school): 35 Laravel migrations with Eloquent relationships |
 | AJAX-driven interfaces | [chat](https://github.com/SHUVO591008/chat) and the dynamic forms in [school](https://github.com/SHUVO591008/school) |
 | Role and permission management | [DynamicRole](https://github.com/SHUVO591008/DynamicRole): study project using Spatie Laravel Permission |
 | Browser APIs | [Javascript-Live-Project](https://github.com/SHUVO591008/Javascript-Live-Project): camera, clipboard, speech recognition |
+
+## Private Work
+
+These repositories are private, so product names and source code are not shown.
+
+| Type of system | Scope | Built with |
+| --- | --- | --- |
+| Education ERP (in development) | Multi-tenant platform for academic, admission, exam, fee, accounting, HR and coaching work | `Laravel 13` `Vue 3` `TypeScript` `Inertia` |
+| Distribution Management System | Sales, delivery, stock, purchasing, accounting, payroll and a REST API | `Laravel 10` `MySQL` `Sanctum` |
 
 ## Featured Projects
 
